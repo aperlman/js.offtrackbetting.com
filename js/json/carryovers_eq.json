@@ -1,44 +1,52 @@
 {
   "carryovers": [
     {
-      "carryoverAmount": 518620,
-      "carryover": "$518,620",
+      "carryoverAmount": 536529,
+      "carryover": "$536,529",
       "wagertype": "Octafecta Jackpot",
       "track": "Churchill Downs",
-      "date": "Nov 28",
-      "ndate": 20261128
+      "date": "Nov 29",
+      "ndate": 20261129
     },
     {
-      "carryoverAmount": 108374,
-      "carryover": "$108,374",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Churchill Downs",
-      "date": "Nov 28",
-      "ndate": 20261128
-    },
-    {
-      "carryoverAmount": 103777,
-      "carryover": "$103,777",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Gulfstream Park",
-      "date": "Nov 28",
-      "ndate": 20261128
-    },
-    {
-      "carryoverAmount": 33483,
-      "carryover": "$33,483",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Fair Grounds",
-      "date": "Nov 28",
-      "ndate": 20261128
-    },
-    {
-      "carryoverAmount": 26934,
-      "carryover": "$26,934",
+      "carryoverAmount": 146954,
+      "carryover": "$146,954",
       "wagertype": "Pick 6",
       "track": "Belmont Park",
-      "date": "Nov 28",
-      "ndate": 20261128
+      "date": "Nov 29",
+      "ndate": 20261129
+    },
+    {
+      "carryoverAmount": 124245,
+      "carryover": "$124,245",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Churchill Downs",
+      "date": "Nov 29",
+      "ndate": 20261129
+    },
+    {
+      "carryoverAmount": 121855,
+      "carryover": "$121,855",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Gulfstream Park",
+      "date": "Nov 29",
+      "ndate": 20261129
+    },
+    {
+      "carryoverAmount": 34281,
+      "carryover": "$34,281",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Fair Grounds",
+      "date": "Dec 03",
+      "ndate": 20261203
+    },
+    {
+      "carryoverAmount": 28297,
+      "carryover": "$28,297",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Charles Town",
+      "date": "Dec 02",
+      "ndate": 20261202
     },
     {
       "carryoverAmount": 24485,
@@ -49,44 +57,28 @@
       "ndate": 20261129
     },
     {
-      "carryoverAmount": 22389,
-      "carryover": "$22,389",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Charles Town",
-      "date": "Nov 28",
-      "ndate": 20261128
-    },
-    {
-      "carryoverAmount": 17519,
-      "carryover": "$17,519",
-      "wagertype": "Pick 5",
-      "track": "Laurel Park",
-      "date": "Nov 28",
-      "ndate": 20261128
-    },
-    {
-      "carryoverAmount": 14112,
-      "carryover": "$14,112",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Laurel Park",
-      "date": "Nov 28",
-      "ndate": 20261128
-    },
-    {
-      "carryoverAmount": 12841,
-      "carryover": "$12,841",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Woodbine",
-      "date": "Nov 28",
-      "ndate": 20261128
-    },
-    {
-      "carryoverAmount": 8147,
-      "carryover": "$8,147",
+      "carryoverAmount": 9476,
+      "carryover": "$9,476",
       "wagertype": "Pick 6 Jackpot",
       "track": "Tampa Bay",
-      "date": "Nov 28",
-      "ndate": 20261128
+      "date": "Dec 02",
+      "ndate": 20261202
+    },
+    {
+      "carryoverAmount": 8518,
+      "carryover": "$8,518",
+      "wagertype": "Classix",
+      "track": "Oaklawn Park",
+      "date": "Dec 04",
+      "ndate": 20261204
+    },
+    {
+      "carryoverAmount": 7260,
+      "carryover": "$7,260",
+      "wagertype": "Super High Five Jackpot",
+      "track": "Woodbine",
+      "date": "Nov 29",
+      "ndate": 20261129
     },
     {
       "carryoverAmount": 3301,
@@ -97,14 +89,6 @@
       "ndate": 20261203
     },
     {
-      "carryoverAmount": 3043,
-      "carryover": "$3,043",
-      "wagertype": "Classix",
-      "track": "Oaklawn Park",
-      "date": "Nov 28",
-      "ndate": 20261128
-    },
-    {
       "carryoverAmount": 2931,
       "carryover": "$2,931",
       "wagertype": "Pick 5 Jackpot",
@@ -113,28 +97,20 @@
       "ndate": 20261130
     },
     {
-      "carryoverAmount": 2545,
-      "carryover": "$2,545",
-      "wagertype": "Super High Five Jackpot",
-      "track": "Woodbine",
-      "date": "Nov 28",
-      "ndate": 20261128
-    },
-    {
-      "carryoverAmount": 1914,
-      "carryover": "$1,914",
+      "carryoverAmount": 2249,
+      "carryover": "$2,249",
       "wagertype": "Pick 6 Jackpot",
       "track": "Turf Paradise",
-      "date": "Nov 28",
-      "ndate": 20261128
+      "date": "Dec 01",
+      "ndate": 20261201
     },
     {
-      "carryoverAmount": 889,
-      "carryover": "$889",
+      "carryoverAmount": 911,
+      "carryover": "$911",
       "wagertype": "3x3",
       "track": "Del Mar",
-      "date": "Nov 28",
-      "ndate": 20261128
+      "date": "Nov 29",
+      "ndate": 20261129
     }
   ]
 }
