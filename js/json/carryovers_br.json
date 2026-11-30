@@ -1,30 +1,6 @@
 {
   "carryovers": [
     {
-      "carryoverAmount": 146954,
-      "carryover": "$146,954",
-      "wagertype": "Pick 6",
-      "track": "Belmont Park",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
-      "carryoverAmount": 124245,
-      "carryover": "$124,245",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Churchill Downs",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
-      "carryoverAmount": 121855,
-      "carryover": "$121,855",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Gulfstream Park",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
       "carryoverAmount": 34281,
       "carryover": "$34,281",
       "wagertype": "Pick 6 Jackpot",
@@ -39,6 +15,14 @@
       "track": "Hollywood Casino At Charles To",
       "date": "Dec 02",
       "ndate": 20261202
+    },
+    {
+      "carryoverAmount": 13048,
+      "carryover": "$13,048",
+      "wagertype": "Jackpot High-5",
+      "track": "Woodbine",
+      "date": "Dec 03",
+      "ndate": 20261203
     },
     {
       "carryoverAmount": 9476,
@@ -57,28 +41,12 @@
       "ndate": 20261204
     },
     {
-      "carryoverAmount": 7260,
-      "carryover": "$7,260",
-      "wagertype": "Jackpot High-5",
+      "carryoverAmount": 3965,
+      "carryover": "$3,965",
+      "wagertype": "Pick 6 Jackpot",
       "track": "Woodbine",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
-      "carryoverAmount": 6007,
-      "carryover": "$6,007",
-      "wagertype": "Z-5 Super Hi-5",
-      "track": "Churchill Downs",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
-      "carryoverAmount": 3397,
-      "carryover": "$3,397",
-      "wagertype": "Z-5 Super Hi-5",
-      "track": "Churchill Downs",
-      "date": "Nov 29",
-      "ndate": 20261129
+      "date": "Dec 03",
+      "ndate": 20261203
     },
     {
       "carryoverAmount": 3301,
@@ -97,14 +65,6 @@
       "ndate": 20261130
     },
     {
-      "carryoverAmount": 2833,
-      "carryover": "$2,833",
-      "wagertype": "Z-5 Super Hi-5",
-      "track": "Churchill Downs",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
       "carryoverAmount": 2249,
       "carryover": "$2,249",
       "wagertype": "Pick 6 Jackpot",
@@ -113,20 +73,12 @@
       "ndate": 20261201
     },
     {
-      "carryoverAmount": 2134,
-      "carryover": "$2,134",
+      "carryoverAmount": 639,
+      "carryover": "$639",
       "wagertype": "Z-5 Super Hi-5",
-      "track": "Churchill Downs",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
-      "carryoverAmount": 1443,
-      "carryover": "$1,443",
-      "wagertype": "Z-5 Super Hi-5",
-      "track": "Churchill Downs",
-      "date": "Nov 29",
-      "ndate": 20261129
+      "track": "Laurel Park",
+      "date": "Dec 04",
+      "ndate": 20261204
     }
   ]
 }

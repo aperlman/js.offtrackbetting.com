@@ -1,38 +1,6 @@
 {
   "carryovers": [
     {
-      "carryoverAmount": 536529,
-      "carryover": "$536,529",
-      "wagertype": "Octafecta Jackpot",
-      "track": "Churchill Downs",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
-      "carryoverAmount": 146954,
-      "carryover": "$146,954",
-      "wagertype": "Pick 6",
-      "track": "Belmont Park",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
-      "carryoverAmount": 124245,
-      "carryover": "$124,245",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Churchill Downs",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
-      "carryoverAmount": 121855,
-      "carryover": "$121,855",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Gulfstream Park",
-      "date": "Nov 29",
-      "ndate": 20261129
-    },
-    {
       "carryoverAmount": 34281,
       "carryover": "$34,281",
       "wagertype": "Pick 6 Jackpot",
@@ -49,12 +17,12 @@
       "ndate": 20261202
     },
     {
-      "carryoverAmount": 24485,
-      "carryover": "$24,485",
-      "wagertype": "Pick 6",
-      "track": "Los Alamitos",
-      "date": "Nov 29",
-      "ndate": 20261129
+      "carryoverAmount": 13048,
+      "carryover": "$13,048",
+      "wagertype": "Super High Five Jackpot",
+      "track": "Woodbine",
+      "date": "Dec 03",
+      "ndate": 20261203
     },
     {
       "carryoverAmount": 9476,
@@ -73,12 +41,12 @@
       "ndate": 20261204
     },
     {
-      "carryoverAmount": 7260,
-      "carryover": "$7,260",
-      "wagertype": "Super High Five Jackpot",
+      "carryoverAmount": 3965,
+      "carryover": "$3,965",
+      "wagertype": "Pick 6 Jackpot",
       "track": "Woodbine",
-      "date": "Nov 29",
-      "ndate": 20261129
+      "date": "Dec 03",
+      "ndate": 20261203
     },
     {
       "carryoverAmount": 3301,
@@ -103,14 +71,6 @@
       "track": "Turf Paradise",
       "date": "Dec 01",
       "ndate": 20261201
-    },
-    {
-      "carryoverAmount": 911,
-      "carryover": "$911",
-      "wagertype": "3x3",
-      "track": "Del Mar",
-      "date": "Nov 29",
-      "ndate": 20261129
     }
   ]
 }
