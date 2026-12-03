@@ -1,6 +1,14 @@
 {
   "carryovers": [
     {
+      "carryoverAmount": 36167,
+      "carryover": "$36,167",
+      "wagertype": "Pick 5 Jackpot",
+      "track": "Parx Racing",
+      "date": "Dec 07",
+      "ndate": 20261207
+    },
+    {
       "carryoverAmount": 34281,
       "carryover": "$34,281",
       "wagertype": "Pick 6 Jackpot",
@@ -9,20 +17,12 @@
       "ndate": 20261203
     },
     {
-      "carryoverAmount": 28297,
-      "carryover": "$28,297",
+      "carryoverAmount": 31798,
+      "carryover": "$31,798",
       "wagertype": "Pick 6 Jackpot",
       "track": "Hollywood Casino At Charles To",
-      "date": "Dec 02",
-      "ndate": 20261202
-    },
-    {
-      "carryoverAmount": 27233,
-      "carryover": "$27,233",
-      "wagertype": "Pick 5 Jackpot",
-      "track": "Parx Racing",
-      "date": "Dec 02",
-      "ndate": 20261202
+      "date": "Dec 03",
+      "ndate": 20261203
     },
     {
       "carryoverAmount": 13048,
@@ -33,12 +33,12 @@
       "ndate": 20261203
     },
     {
-      "carryoverAmount": 9476,
-      "carryover": "$9,476",
+      "carryoverAmount": 12831,
+      "carryover": "$12,831",
       "wagertype": "Pick 6 Jackpot",
       "track": "Tampa Bay Downs",
-      "date": "Dec 02",
-      "ndate": 20261202
+      "date": "Dec 04",
+      "ndate": 20261204
     },
     {
       "carryoverAmount": 8518,
@@ -49,18 +49,26 @@
       "ndate": 20261204
     },
     {
-      "carryoverAmount": 5548,
-      "carryover": "$5,548",
+      "carryoverAmount": 7551,
+      "carryover": "$7,551",
       "wagertype": "Pick 6 Jackpot",
       "track": "Turf Paradise",
-      "date": "Dec 02",
-      "ndate": 20261202
+      "date": "Dec 05",
+      "ndate": 20261205
     },
     {
       "carryoverAmount": 3965,
       "carryover": "$3,965",
       "wagertype": "Pick 6 Jackpot",
       "track": "Woodbine",
+      "date": "Dec 03",
+      "ndate": 20261203
+    },
+    {
+      "carryoverAmount": 3335,
+      "carryover": "$3,335",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Mahoning Valley Race Course",
       "date": "Dec 03",
       "ndate": 20261203
     },
@@ -73,20 +81,20 @@
       "ndate": 20261203
     },
     {
-      "carryoverAmount": 1693,
-      "carryover": "$1,693",
+      "carryoverAmount": 2119,
+      "carryover": "$2,119",
       "wagertype": "Pick 6 Jackpot",
-      "track": "Mahoning Valley Race Course",
-      "date": "Dec 02",
-      "ndate": 20261202
+      "track": "Turfway Park",
+      "date": "Dec 03",
+      "ndate": 20261203
     },
     {
-      "carryoverAmount": 1092,
-      "carryover": "$1,092",
+      "carryoverAmount": 1222,
+      "carryover": "$1,222",
       "wagertype": "Super High Five",
-      "track": "Mountaineer Casino Racetrack",
-      "date": "Dec 02",
-      "ndate": 20261202
+      "track": "Turfway Park",
+      "date": "Dec 03",
+      "ndate": 20261203
     },
     {
       "carryoverAmount": 639,
