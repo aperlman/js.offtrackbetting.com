@@ -1,6 +1,22 @@
 {
   "carryovers": [
     {
+      "carryoverAmount": 73521,
+      "carryover": "$73,521",
+      "wagertype": "Pick 5",
+      "track": "Gulfstream Park",
+      "date": "Dec 04",
+      "ndate": 20261204
+    },
+    {
+      "carryoverAmount": 37202,
+      "carryover": "$37,202",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Fair Grounds",
+      "date": "Dec 04",
+      "ndate": 20261204
+    },
+    {
       "carryoverAmount": 36167,
       "carryover": "$36,167",
       "wagertype": "Pick 5 Jackpot",
@@ -9,28 +25,12 @@
       "ndate": 20261207
     },
     {
-      "carryoverAmount": 34281,
-      "carryover": "$34,281",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Fair Grounds",
-      "date": "Dec 03",
-      "ndate": 20261203
-    },
-    {
-      "carryoverAmount": 31798,
-      "carryover": "$31,798",
+      "carryoverAmount": 35695,
+      "carryover": "$35,695",
       "wagertype": "Pick 6 Jackpot",
       "track": "Hollywood Casino At Charles To",
-      "date": "Dec 03",
-      "ndate": 20261203
-    },
-    {
-      "carryoverAmount": 13048,
-      "carryover": "$13,048",
-      "wagertype": "Jackpot High-5",
-      "track": "Woodbine",
-      "date": "Dec 03",
-      "ndate": 20261203
+      "date": "Dec 04",
+      "ndate": 20261204
     },
     {
       "carryoverAmount": 12831,
@@ -57,44 +57,52 @@
       "ndate": 20261205
     },
     {
-      "carryoverAmount": 3965,
-      "carryover": "$3,965",
+      "carryoverAmount": 5921,
+      "carryover": "$5,921",
       "wagertype": "Pick 6 Jackpot",
-      "track": "Woodbine",
-      "date": "Dec 03",
-      "ndate": 20261203
+      "track": "Gulfstream Park",
+      "date": "Dec 04",
+      "ndate": 20261204
     },
     {
-      "carryoverAmount": 3335,
-      "carryover": "$3,335",
+      "carryoverAmount": 5041,
+      "carryover": "$5,041",
       "wagertype": "Pick 6 Jackpot",
-      "track": "Mahoning Valley Race Course",
-      "date": "Dec 03",
-      "ndate": 20261203
+      "track": "Turfway Park",
+      "date": "Dec 04",
+      "ndate": 20261204
     },
     {
-      "carryoverAmount": 3301,
-      "carryover": "$3,301",
+      "carryoverAmount": 4434,
+      "carryover": "$4,434",
+      "wagertype": "Super High Five",
+      "track": "Penn National",
+      "date": "Dec 04",
+      "ndate": 20261204
+    },
+    {
+      "carryoverAmount": 4007,
+      "carryover": "$4,007",
       "wagertype": "Jackpot High-5",
       "track": "Penn National",
-      "date": "Dec 03",
-      "ndate": 20261203
+      "date": "Dec 04",
+      "ndate": 20261204
     },
     {
-      "carryoverAmount": 2119,
-      "carryover": "$2,119",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Turfway Park",
-      "date": "Dec 03",
-      "ndate": 20261203
+      "carryoverAmount": 2935,
+      "carryover": "$2,935",
+      "wagertype": "Pick 5",
+      "track": "Penn National",
+      "date": "Dec 04",
+      "ndate": 20261204
     },
     {
-      "carryoverAmount": 1222,
-      "carryover": "$1,222",
+      "carryoverAmount": 2796,
+      "carryover": "$2,796",
       "wagertype": "Super High Five",
       "track": "Turfway Park",
-      "date": "Dec 03",
-      "ndate": 20261203
+      "date": "Dec 04",
+      "ndate": 20261204
     },
     {
       "carryoverAmount": 639,
