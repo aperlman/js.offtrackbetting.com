@@ -1,6 +1,14 @@
 {
   "carryovers": [
     {
+      "carryoverAmount": 51616,
+      "carryover": "$51,616",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Gulfstream Park",
+      "date": "Dec 10",
+      "ndate": 20261210
+    },
+    {
       "carryoverAmount": 45299,
       "carryover": "$45,299",
       "wagertype": "Pick 6 Jackpot",
@@ -9,12 +17,12 @@
       "ndate": 20261209
     },
     {
-      "carryoverAmount": 39132,
-      "carryover": "$39,132",
+      "carryoverAmount": 40754,
+      "carryover": "$40,754",
       "wagertype": "Pick 6 Jackpot",
       "track": "Fair Grounds",
-      "date": "Dec 06",
-      "ndate": 20261206
+      "date": "Dec 10",
+      "ndate": 20261210
     },
     {
       "carryoverAmount": 36167,
@@ -25,20 +33,12 @@
       "ndate": 20261207
     },
     {
-      "carryoverAmount": 32900,
-      "carryover": "$32,900",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Gulfstream Park",
-      "date": "Dec 06",
-      "ndate": 20261206
-    },
-    {
-      "carryoverAmount": 25782,
-      "carryover": "$25,782",
-      "wagertype": "Pick 6",
-      "track": "Los Alamitos Race Course",
-      "date": "Dec 06",
-      "ndate": 20261206
+      "carryoverAmount": 32131,
+      "carryover": "$32,131",
+      "wagertype": "Super High Five",
+      "track": "Turfway Park",
+      "date": "Dec 09",
+      "ndate": 20261209
     },
     {
       "carryoverAmount": 16885,
@@ -49,44 +49,28 @@
       "ndate": 20261209
     },
     {
-      "carryoverAmount": 14902,
-      "carryover": "$14,902",
+      "carryoverAmount": 16184,
+      "carryover": "$16,184",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Turfway Park",
+      "date": "Dec 09",
+      "ndate": 20261209
+    },
+    {
+      "carryoverAmount": 8242,
+      "carryover": "$8,242",
       "wagertype": "Super High Five",
-      "track": "Turfway Park",
-      "date": "Dec 06",
-      "ndate": 20261206
+      "track": "Gulfstream Park",
+      "date": "Dec 10",
+      "ndate": 20261210
     },
     {
-      "carryoverAmount": 12198,
-      "carryover": "$12,198",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Turfway Park",
-      "date": "Dec 06",
-      "ndate": 20261206
-    },
-    {
-      "carryoverAmount": 8095,
-      "carryover": "$8,095",
-      "wagertype": "Pick 6",
-      "track": "Los Alamitos",
-      "date": "Dec 06",
-      "ndate": 20261206
-    },
-    {
-      "carryoverAmount": 7386,
-      "carryover": "$7,386",
-      "wagertype": "Pick 6 Jackpot",
+      "carryoverAmount": 7101,
+      "carryover": "$7,101",
+      "wagertype": "Jackpot High-5",
       "track": "Woodbine",
-      "date": "Dec 06",
-      "ndate": 20261206
-    },
-    {
-      "carryoverAmount": 6428,
-      "carryover": "$6,428",
-      "wagertype": "Super High Five",
-      "track": "Los Alamitos Race Course",
-      "date": "Dec 06",
-      "ndate": 20261206
+      "date": "Dec 10",
+      "ndate": 20261210
     },
     {
       "carryoverAmount": 5674,
@@ -105,12 +89,28 @@
       "ndate": 20261210
     },
     {
-      "carryoverAmount": 2088,
-      "carryover": "$2,088",
-      "wagertype": "Z-5 Super Hi-5",
+      "carryoverAmount": 1724,
+      "carryover": "$1,724",
+      "wagertype": "Super High Five",
+      "track": "Mountaineer Casino Racetrack",
+      "date": "Dec 07",
+      "ndate": 20261207
+    },
+    {
+      "carryoverAmount": 1216,
+      "carryover": "$1,216",
+      "wagertype": "Pick 5",
+      "track": "Mahoning Valley Race Course",
+      "date": "Dec 07",
+      "ndate": 20261207
+    },
+    {
+      "carryoverAmount": 986,
+      "carryover": "$986",
+      "wagertype": "Pick 6 Jackpot",
       "track": "Laurel Park",
-      "date": "Dec 06",
-      "ndate": 20261206
+      "date": "Dec 11",
+      "ndate": 20261211
     },
     {
       "carryoverAmount": 595,
