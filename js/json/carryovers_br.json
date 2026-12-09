@@ -1,12 +1,20 @@
 {
   "carryovers": [
     {
-      "carryoverAmount": 59745,
-      "carryover": "$59,745",
+      "carryoverAmount": 89298,
+      "carryover": "$89,298",
       "wagertype": "Pick 5 Jackpot",
       "track": "Parx Racing",
-      "date": "Dec 08",
-      "ndate": 20261208
+      "date": "Dec 09",
+      "ndate": 20261209
+    },
+    {
+      "carryoverAmount": 72243,
+      "carryover": "$72,243",
+      "wagertype": "Pick 5 Jackpot",
+      "track": "Parx Racing",
+      "date": "Dec 09",
+      "ndate": 20261209
     },
     {
       "carryoverAmount": 51616,
@@ -15,14 +23,6 @@
       "track": "Gulfstream Park",
       "date": "Dec 10",
       "ndate": 20261210
-    },
-    {
-      "carryoverAmount": 45624,
-      "carryover": "$45,624",
-      "wagertype": "Pick 5 Jackpot",
-      "track": "Parx Racing",
-      "date": "Dec 08",
-      "ndate": 20261208
     },
     {
       "carryoverAmount": 45299,
@@ -97,12 +97,20 @@
       "ndate": 20261210
     },
     {
-      "carryoverAmount": 1652,
-      "carryover": "$1,652",
+      "carryoverAmount": 4487,
+      "carryover": "$4,487",
       "wagertype": "Pick 6 Jackpot",
       "track": "Mahoning Valley Race Course",
-      "date": "Dec 08",
-      "ndate": 20261208
+      "date": "Dec 09",
+      "ndate": 20261209
+    },
+    {
+      "carryoverAmount": 2219,
+      "carryover": "$2,219",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Turf Paradise",
+      "date": "Dec 09",
+      "ndate": 20261209
     },
     {
       "carryoverAmount": 986,
@@ -111,14 +119,6 @@
       "track": "Laurel Park",
       "date": "Dec 11",
       "ndate": 20261211
-    },
-    {
-      "carryoverAmount": 595,
-      "carryover": "$595",
-      "wagertype": "Pick 5",
-      "track": "Turf Paradise",
-      "date": "Dec 08",
-      "ndate": 20261208
     }
   ]
 }
