@@ -1,20 +1,28 @@
 {
   "carryovers": [
     {
+      "carryoverAmount": 298652,
+      "carryover": "$298,652",
+      "wagertype": "Pick 6",
+      "track": "Belmont Park",
+      "date": "Dec 17",
+      "ndate": 20261217
+    },
+    {
+      "carryoverAmount": 126307,
+      "carryover": "$126,307",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Gulfstream Park",
+      "date": "Dec 17",
+      "ndate": 20261217
+    },
+    {
       "carryoverAmount": 111381,
       "carryover": "$111,381",
       "wagertype": "Pick 5 Jackpot",
       "track": "Parx Racing",
       "date": "Dec 14",
       "ndate": 20261214
-    },
-    {
-      "carryoverAmount": 105622,
-      "carryover": "$105,622",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Gulfstream Park",
-      "date": "Dec 13",
-      "ndate": 20261213
     },
     {
       "carryoverAmount": 99431,
@@ -25,14 +33,6 @@
       "ndate": 20261214
     },
     {
-      "carryoverAmount": 93729,
-      "carryover": "$93,729",
-      "wagertype": "Pick 6",
-      "track": "Belmont Park",
-      "date": "Dec 13",
-      "ndate": 20261213
-    },
-    {
       "carryoverAmount": 61655,
       "carryover": "$61,655",
       "wagertype": "Pick 6 Jackpot",
@@ -41,28 +41,20 @@
       "ndate": 20261216
     },
     {
-      "carryoverAmount": 50693,
-      "carryover": "$50,693",
-      "wagertype": "Pick 6",
-      "track": "Los Alamitos Race Course",
-      "date": "Dec 13",
-      "ndate": 20261213
-    },
-    {
-      "carryoverAmount": 45270,
-      "carryover": "$45,270",
+      "carryoverAmount": 46660,
+      "carryover": "$46,660",
       "wagertype": "Pick 6 Jackpot",
       "track": "Fair Grounds",
-      "date": "Dec 13",
-      "ndate": 20261213
+      "date": "Dec 17",
+      "ndate": 20261217
     },
     {
-      "carryoverAmount": 35340,
-      "carryover": "$35,340",
+      "carryoverAmount": 40243,
+      "carryover": "$40,243",
       "wagertype": "Pick 6 Jackpot",
       "track": "Turfway Park",
-      "date": "Dec 13",
-      "ndate": 20261213
+      "date": "Dec 16",
+      "ndate": 20261216
     },
     {
       "carryoverAmount": 24958,
@@ -73,20 +65,20 @@
       "ndate": 20261216
     },
     {
-      "carryoverAmount": 13660,
-      "carryover": "$13,660",
-      "wagertype": "Super High Five",
-      "track": "Turfway Park",
-      "date": "Dec 13",
-      "ndate": 20261213
-    },
-    {
       "carryoverAmount": 9071,
       "carryover": "$9,071",
       "wagertype": "Jackpot High-5",
       "track": "Penn National",
       "date": "Dec 17",
       "ndate": 20261217
+    },
+    {
+      "carryoverAmount": 8729,
+      "carryover": "$8,729",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Mahoning Valley Race Course",
+      "date": "Dec 14",
+      "ndate": 20261214
     },
     {
       "carryoverAmount": 8258,
@@ -97,28 +89,20 @@
       "ndate": 20261217
     },
     {
-      "carryoverAmount": 7705,
-      "carryover": "$7,705",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Mahoning Valley Race Course",
-      "date": "Dec 13",
-      "ndate": 20261213
-    },
-    {
-      "carryoverAmount": 6546,
-      "carryover": "$6,546",
-      "wagertype": "Super High Five",
-      "track": "Los Alamitos Race Course",
-      "date": "Dec 13",
-      "ndate": 20261213
-    },
-    {
       "carryoverAmount": 5086,
       "carryover": "$5,086",
       "wagertype": "Pick 6 Jackpot",
       "track": "Turf Paradise",
       "date": "Dec 15",
       "ndate": 20261215
+    },
+    {
+      "carryoverAmount": 4005,
+      "carryover": "$4,005",
+      "wagertype": "Classix",
+      "track": "Oaklawn Park",
+      "date": "Dec 18",
+      "ndate": 20261218
     },
     {
       "carryoverAmount": 3597,
@@ -129,20 +113,20 @@
       "ndate": 20261217
     },
     {
-      "carryoverAmount": 2409,
-      "carryover": "$2,409",
+      "carryoverAmount": 3276,
+      "carryover": "$3,276",
       "wagertype": "Pick 6 Jackpot",
       "track": "Laurel Park",
-      "date": "Dec 13",
-      "ndate": 20261213
+      "date": "Dec 18",
+      "ndate": 20261218
     },
     {
-      "carryoverAmount": 1676,
-      "carryover": "$1,676",
+      "carryoverAmount": 2762,
+      "carryover": "$2,762",
       "wagertype": "Z-5 Super Hi-5",
       "track": "Laurel Park",
-      "date": "Dec 13",
-      "ndate": 20261213
+      "date": "Dec 18",
+      "ndate": 20261218
     },
     {
       "carryoverAmount": 1039,
