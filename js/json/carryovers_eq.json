@@ -1,12 +1,20 @@
 {
   "carryovers": [
     {
-      "carryoverAmount": 606115,
-      "carryover": "$606,115",
+      "carryoverAmount": 615951,
+      "carryover": "$615,951",
       "wagertype": "Octafecta Jackpot",
       "track": "Turfway Park",
-      "date": "Dec 18",
-      "ndate": 20261218
+      "date": "Dec 19",
+      "ndate": 20261219
+    },
+    {
+      "carryoverAmount": 151928,
+      "carryover": "$151,928",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Gulfstream Park",
+      "date": "Dec 19",
+      "ndate": 20261219
     },
     {
       "carryoverAmount": 144317,
@@ -17,44 +25,36 @@
       "ndate": 20261221
     },
     {
-      "carryoverAmount": 136723,
-      "carryover": "$136,723",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Gulfstream Park",
-      "date": "Dec 18",
-      "ndate": 20261218
-    },
-    {
-      "carryoverAmount": 74165,
-      "carryover": "$74,165",
+      "carryoverAmount": 84113,
+      "carryover": "$84,113",
       "wagertype": "Pick 6 Jackpot",
       "track": "Charles Town",
-      "date": "Dec 18",
-      "ndate": 20261218
+      "date": "Dec 19",
+      "ndate": 20261219
     },
     {
-      "carryoverAmount": 48322,
-      "carryover": "$48,322",
+      "carryoverAmount": 49354,
+      "carryover": "$49,354",
       "wagertype": "Pick 6 Jackpot",
       "track": "Fair Grounds",
-      "date": "Dec 18",
-      "ndate": 20261218
+      "date": "Dec 19",
+      "ndate": 20261219
     },
     {
-      "carryoverAmount": 47063,
-      "carryover": "$47,063",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Turfway Park",
-      "date": "Dec 18",
-      "ndate": 20261218
+      "carryoverAmount": 33072,
+      "carryover": "$33,072",
+      "wagertype": "Pick 6",
+      "track": "Belmont Park",
+      "date": "Dec 19",
+      "ndate": 20261219
     },
     {
-      "carryoverAmount": 30677,
-      "carryover": "$30,677",
+      "carryoverAmount": 32330,
+      "carryover": "$32,330",
       "wagertype": "Pick 6 Jackpot",
       "track": "Tampa Bay",
-      "date": "Dec 18",
-      "ndate": 20261218
+      "date": "Dec 19",
+      "ndate": 20261219
     },
     {
       "carryoverAmount": 13812,
@@ -65,22 +65,6 @@
       "ndate": 20261220
     },
     {
-      "carryoverAmount": 12822,
-      "carryover": "$12,822",
-      "wagertype": "Super High Five Jackpot",
-      "track": "Penn National",
-      "date": "Dec 18",
-      "ndate": 20261218
-    },
-    {
-      "carryoverAmount": 6807,
-      "carryover": "$6,807",
-      "wagertype": "Pick 5",
-      "track": "Penn National",
-      "date": "Dec 18",
-      "ndate": 20261218
-    },
-    {
       "carryoverAmount": 5086,
       "carryover": "$5,086",
       "wagertype": "Pick 6 Jackpot",
@@ -89,26 +73,50 @@
       "ndate": 20261219
     },
     {
-      "carryoverAmount": 4005,
-      "carryover": "$4,005",
-      "wagertype": "Classix",
-      "track": "Oaklawn Park",
-      "date": "Dec 18",
-      "ndate": 20261218
-    },
-    {
-      "carryoverAmount": 3276,
-      "carryover": "$3,276",
+      "carryoverAmount": 4057,
+      "carryover": "$4,057",
       "wagertype": "Pick 6 Jackpot",
       "track": "Laurel Park",
-      "date": "Dec 18",
-      "ndate": 20261218
+      "date": "Dec 19",
+      "ndate": 20261219
+    },
+    {
+      "carryoverAmount": 3538,
+      "carryover": "$3,538",
+      "wagertype": "Super High Five",
+      "track": "Turfway Park",
+      "date": "Dec 19",
+      "ndate": 20261219
     },
     {
       "carryoverAmount": 1039,
       "carryover": "$1,039",
       "wagertype": "Pick 5",
       "track": "Turf Paradise",
+      "date": "Dec 19",
+      "ndate": 20261219
+    },
+    {
+      "carryoverAmount": 841,
+      "carryover": "$841",
+      "wagertype": "Super High Five",
+      "track": "Sam Houston",
+      "date": "Dec 19",
+      "ndate": 20261219
+    },
+    {
+      "carryoverAmount": 538,
+      "carryover": "$538",
+      "wagertype": "Pick 5",
+      "track": "Sam Houston",
+      "date": "Dec 19",
+      "ndate": 20261219
+    },
+    {
+      "carryoverAmount": 251,
+      "carryover": "$251",
+      "wagertype": "Super High Five",
+      "track": "Sam Houston",
       "date": "Dec 19",
       "ndate": 20261219
     }
