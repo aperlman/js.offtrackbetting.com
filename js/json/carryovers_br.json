@@ -1,44 +1,36 @@
 {
   "carryovers": [
     {
-      "carryoverAmount": 151928,
-      "carryover": "$151,928",
+      "carryoverAmount": 180042,
+      "carryover": "$180,042",
       "wagertype": "Pick 6 Jackpot",
       "track": "Gulfstream Park",
-      "date": "Dec 19",
-      "ndate": 20261219
+      "date": "Dec 20",
+      "ndate": 20261220
     },
     {
-      "carryoverAmount": 84113,
-      "carryover": "$84,113",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Hollywood Casino At Charles To",
-      "date": "Dec 19",
-      "ndate": 20261219
-    },
-    {
-      "carryoverAmount": 49354,
-      "carryover": "$49,354",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Fair Grounds",
-      "date": "Dec 19",
-      "ndate": 20261219
-    },
-    {
-      "carryoverAmount": 33072,
-      "carryover": "$33,072",
+      "carryoverAmount": 127101,
+      "carryover": "$127,101",
       "wagertype": "Pick 6",
       "track": "Belmont Park",
-      "date": "Dec 19",
-      "ndate": 20261219
+      "date": "Dec 20",
+      "ndate": 20261220
     },
     {
-      "carryoverAmount": 32330,
-      "carryover": "$32,330",
+      "carryoverAmount": 54196,
+      "carryover": "$54,196",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Fair Grounds",
+      "date": "Dec 20",
+      "ndate": 20261220
+    },
+    {
+      "carryoverAmount": 38290,
+      "carryover": "$38,290",
       "wagertype": "Pick 6 Jackpot",
       "track": "Tampa Bay Downs",
-      "date": "Dec 19",
-      "ndate": 20261219
+      "date": "Dec 23",
+      "ndate": 20261223
     },
     {
       "carryoverAmount": 13812,
@@ -49,44 +41,76 @@
       "ndate": 20261220
     },
     {
-      "carryoverAmount": 4057,
-      "carryover": "$4,057",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Laurel Park",
-      "date": "Dec 19",
-      "ndate": 20261219
+      "carryoverAmount": 9998,
+      "carryover": "$9,998",
+      "wagertype": "Pick 6",
+      "track": "Los Alamitos",
+      "date": "Dec 20",
+      "ndate": 20261220
     },
     {
-      "carryoverAmount": 3538,
-      "carryover": "$3,538",
+      "carryoverAmount": 6371,
+      "carryover": "$6,371",
       "wagertype": "Super High Five",
       "track": "Turfway Park",
-      "date": "Dec 19",
-      "ndate": 20261219
+      "date": "Dec 20",
+      "ndate": 20261220
     },
     {
-      "carryoverAmount": 841,
-      "carryover": "$841",
-      "wagertype": "Super High Five",
-      "track": "Sam Houston Race Park",
-      "date": "Dec 19",
-      "ndate": 20261219
+      "carryoverAmount": 6223,
+      "carryover": "$6,223",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Laurel Park",
+      "date": "Dec 20",
+      "ndate": 20261220
     },
     {
-      "carryoverAmount": 538,
-      "carryover": "$538",
+      "carryoverAmount": 5963,
+      "carryover": "$5,963",
+      "wagertype": "Classix",
+      "track": "Oaklawn Park",
+      "date": "Dec 20",
+      "ndate": 20261220
+    },
+    {
+      "carryoverAmount": 3423,
+      "carryover": "$3,423",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Turfway Park",
+      "date": "Dec 20",
+      "ndate": 20261220
+    },
+    {
+      "carryoverAmount": 1626,
+      "carryover": "$1,626",
       "wagertype": "Pick 5",
       "track": "Sam Houston Race Park",
-      "date": "Dec 19",
-      "ndate": 20261219
+      "date": "Dec 26",
+      "ndate": 20261226
     },
     {
-      "carryoverAmount": 251,
-      "carryover": "$251",
+      "carryoverAmount": 1373,
+      "carryover": "$1,373",
       "wagertype": "Super High Five",
       "track": "Sam Houston Race Park",
-      "date": "Dec 19",
-      "ndate": 20261219
+      "date": "Dec 26",
+      "ndate": 20261226
+    },
+    {
+      "carryoverAmount": 1179,
+      "carryover": "$1,179",
+      "wagertype": "Super High Five",
+      "track": "Sam Houston Race Park",
+      "date": "Dec 26",
+      "ndate": 20261226
+    },
+    {
+      "carryoverAmount": 552,
+      "carryover": "$552",
+      "wagertype": "Z-5 Super Hi-5",
+      "track": "Laurel Park",
+      "date": "Dec 20",
+      "ndate": 20261220
     }
   ]
 }
