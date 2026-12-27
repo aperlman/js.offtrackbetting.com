@@ -1,84 +1,108 @@
 {
   "carryovers": [
     {
-      "carryoverAmount": 244928,
-      "carryover": "$244,928",
+      "carryoverAmount": 285702,
+      "carryover": "$285,702",
+      "wagertype": "Pick 5",
+      "track": "Belmont Park",
+      "date": "Dec 27",
+      "ndate": 20261227
+    },
+    {
+      "carryoverAmount": 280106,
+      "carryover": "$280,106",
       "wagertype": "Pick 6 Jackpot",
       "track": "Gulfstream Park",
-      "date": "Dec 26",
-      "ndate": 20261226
+      "date": "Dec 27",
+      "ndate": 20261227
     },
     {
-      "carryoverAmount": 55885,
-      "carryover": "$55,885",
-      "wagertype": "Pick 6 Jackpot",
-      "track": "Fair Grounds",
-      "date": "Dec 26",
-      "ndate": 20261226
-    },
-    {
-      "carryoverAmount": 55236,
-      "carryover": "$55,236",
+      "carryoverAmount": 59292,
+      "carryover": "$59,292",
       "wagertype": "Pick 6 Jackpot",
       "track": "Tampa Bay Downs",
-      "date": "Dec 26",
-      "ndate": 20261226
+      "date": "Dec 27",
+      "ndate": 20261227
     },
     {
-      "carryoverAmount": 49862,
-      "carryover": "$49,862",
+      "carryoverAmount": 58388,
+      "carryover": "$58,388",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Fair Grounds",
+      "date": "Dec 27",
+      "ndate": 20261227
+    },
+    {
+      "carryoverAmount": 57583,
+      "carryover": "$57,583",
+      "wagertype": "Pick 6",
+      "track": "Belmont Park",
+      "date": "Dec 27",
+      "ndate": 20261227
+    },
+    {
+      "carryoverAmount": 55907,
+      "carryover": "$55,907",
       "wagertype": "Pick 6 Jackpot",
       "track": "Turfway Park",
-      "date": "Dec 26",
-      "ndate": 20261226
+      "date": "Dec 30",
+      "ndate": 20261230
     },
     {
-      "carryoverAmount": 10811,
-      "carryover": "$10,811",
+      "carryoverAmount": 15388,
+      "carryover": "$15,388",
       "wagertype": "Classix",
       "track": "Oaklawn Park",
-      "date": "Dec 26",
-      "ndate": 20261226
+      "date": "Dec 27",
+      "ndate": 20261227
     },
     {
-      "carryoverAmount": 7653,
-      "carryover": "$7,653",
+      "carryoverAmount": 9008,
+      "carryover": "$9,008",
       "wagertype": "Pick 6 Jackpot",
       "track": "Laurel Park",
-      "date": "Dec 26",
-      "ndate": 20261226
+      "date": "Dec 27",
+      "ndate": 20261227
     },
     {
-      "carryoverAmount": 1626,
-      "carryover": "$1,626",
+      "carryoverAmount": 4686,
+      "carryover": "$4,686",
+      "wagertype": "Super High Five",
+      "track": "Turfway Park",
+      "date": "Dec 30",
+      "ndate": 20261230
+    },
+    {
+      "carryoverAmount": 3467,
+      "carryover": "$3,467",
       "wagertype": "Pick 5",
       "track": "Sam Houston Race Park",
-      "date": "Dec 26",
-      "ndate": 20261226
+      "date": "Dec 27",
+      "ndate": 20261227
     },
     {
-      "carryoverAmount": 1373,
-      "carryover": "$1,373",
-      "wagertype": "Super High Five",
-      "track": "Sam Houston Race Park",
-      "date": "Dec 26",
-      "ndate": 20261226
-    },
-    {
-      "carryoverAmount": 1179,
-      "carryover": "$1,179",
-      "wagertype": "Super High Five",
-      "track": "Sam Houston Race Park",
-      "date": "Dec 26",
-      "ndate": 20261226
-    },
-    {
-      "carryoverAmount": 1110,
-      "carryover": "$1,110",
+      "carryoverAmount": 1877,
+      "carryover": "$1,877",
       "wagertype": "Z-5 Super Hi-5",
       "track": "Laurel Park",
-      "date": "Dec 26",
-      "ndate": 20261226
+      "date": "Dec 27",
+      "ndate": 20261227
+    },
+    {
+      "carryoverAmount": 770,
+      "carryover": "$770",
+      "wagertype": "Jackpot High-5",
+      "track": "Sam Houston Race Park",
+      "date": "Dec 27",
+      "ndate": 20261227
+    },
+    {
+      "carryoverAmount": 289,
+      "carryover": "$289",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Turf Paradise",
+      "date": "Dec 29",
+      "ndate": 20261229
     }
   ]
 }
