@@ -1,28 +1,12 @@
 {
   "carryovers": [
     {
-      "carryoverAmount": 270659,
-      "carryover": "$270,659",
-      "wagertype": "Pick 5 Jackpot",
-      "track": "Parx Racing",
-      "date": "Dec 31",
-      "ndate": 20261231
-    },
-    {
-      "carryoverAmount": 257696,
-      "carryover": "$257,696",
-      "wagertype": "Pick 5 Jackpot",
-      "track": "Parx Racing",
-      "date": "Dec 31",
-      "ndate": 20261231
-    },
-    {
-      "carryoverAmount": 75835,
-      "carryover": "$75,835",
+      "carryoverAmount": 80276,
+      "carryover": "$80,276",
       "wagertype": "Pick 6 Jackpot",
       "track": "Fair Grounds",
-      "date": "Dec 31",
-      "ndate": 20261231
+      "date": "Jan 01",
+      "ndate": 20270101
     },
     {
       "carryoverAmount": 71339,
@@ -47,6 +31,14 @@
       "track": "Santa Anita",
       "date": "Jan 02",
       "ndate": 20270102
+    },
+    {
+      "carryoverAmount": 17591,
+      "carryover": "$17,591",
+      "wagertype": "Pick 6 Jackpot",
+      "track": "Gulfstream Park",
+      "date": "Jan 01",
+      "ndate": 20270101
     },
     {
       "carryoverAmount": 5204,
