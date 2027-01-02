@@ -25,7 +25,3 @@ chmod +x .git/hooks/pre-push scripts/sync-to-s3.sh
 ## Future Improvement
 
 Replace the workstation-local hook with a GitHub Actions workflow that runs after GitHub accepts the push. This will make GitHub the source of truth and avoid publishing assets before the remote push is confirmed.
-
-## Update
-
-Added `/scratches/*` but it's populated from Lambda so it's ignored here.
