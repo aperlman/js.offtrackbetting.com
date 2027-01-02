@@ -4,7 +4,7 @@
   var DEFAULT_URL = 'https://json.offtrackbetting.com/scratches/v1/latest.json';
   var STALE_MS = 30 * 60 * 1000;
   var TIMEOUT_MS = 15000;
-  var HEADER_OFFSET = '70px'; // keeps headings clear of the fixed site header
+  var HEADER_OFFSET = '100px'; // the fixed site header is up to 90px tall on phones
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
   function el(tag, className, text) {
